@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital Store — Freedom Mutepfe</title>
+  <meta name="description" content="Shop for books, workbooks, and sanctuary sessions by Freedom Mutepfe. Secure checkout for your inner transformation journey." />
+  <link rel="canonical" href="https://www.yourdomain.com/store.html" />
+  <style>
+    :root{
+      --soft-sage:#cbd8cc;
+      --parchment:#fbf6ee;
+      --warm-slate:#3b3a3a;
+      --muted:#8a8a89;
+      --rounded:12px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto;
+    }
+    body{margin:0;background:var(--parchment);color:var(--warm-slate);}
+    .wrap{max-width:1100px;margin:40px auto;padding:28px;background:white;border-radius:var(--rounded);box-shadow:0 8px 30px rgba(30,31,32,0.06)}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:28px;}
+    header img{width:90px;height:90px;border-radius:12px;object-fit:cover}
+    h1{margin:4px 0 6px}
+    p{color:var(--muted);line-height:1.6}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:24px;}
+    .product-item{background:var(--parchment);padding:18px;border-radius:var(--rounded);box-shadow:0 4px 12px rgba(40,41,43,0.04);text-align:center;}
+    .product-item img{max-width:180px;height:auto;border-radius:8px;margin-bottom:14px;box-shadow:0 4px 10px rgba(0,0,0,0.08)}
+    .product-item h3{margin:0 0 8px;color:var(--warm-slate)}
+    .product-item .price{font-weight:700;color:var(--warm-slate);font-size:18px;margin:8px 0;}
+    .product-item p{font-size:14px;color:var(--muted)}
+    .product-item button.cta{display:inline-block;margin-top:16px;padding:10px 16px;border-radius:8px;background:var(--soft-sage);color:var(--warm-slate);text-decoration:none;font-weight:700;border:none;cursor:pointer}
+    .product-item button.cta:hover{opacity:0.9}
+    /* Add more styles as needed */
+    nav a{margin-left:18px;color:var(--warm-slate);text-decoration:none;font-weight:600;}
+    footer{margin-top:36px;border-top:1px solid rgba(60,62,60,0.06);padding-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    .nav-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+    /* Basic overlay for checkout */
+    #checkoutOverlay {
+        display: none; /* Hidden by default */
+        position: fixed; /* Stay in place */
+        z-index: 1000; /* Sit on top */
+        left: 0;
+        top: 0;
+        width: 100%; /* Full width */
+        height: 100%; /* Full height */
+        overflow: auto; /* Enable scroll if needed */
+        background-color: rgba(59,58,58,0.7); /* Black w/ opacity */
+        backdrop-filter: blur(5px);
+    }
+    #checkoutContent {
+        background-color: var(--parchment);
+        margin: 10% auto; /* 10% from the top and centered */
+        padding: 30px;
+        border-radius: var(--rounded);
+        width: 80%; /* Could be more or less, depending on screen size */
+        max-width: 600px;
+        box-shadow: 0 12px 36px rgba(0,0,0,0.16);
+        position: relative;
+        text-align: center;
+    }
+    #checkoutContent h2 { margin-top: 0;}
+    #closeCheckout {
+        position: absolute;
+        top: 15px;
+        right: 25px;
+        font-size: 30px;
+        font-weight: bold;
+        color: var(--muted);
+        cursor: pointer;
+    }
+    #closeCheckout:hover, #closeCheckout:focus {
+        color: var(--warm-slate);
+        text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="nav-header">
+      <div class="brand" aria-label="Freedom Mutepfe">
+        <div style="font-size:20px;font-weight:700;">Freedom Mutepfe</div>
+        <div style="color:var(--muted);font-size:13px;margin-top:4px">Inner Transformation</div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/books.html">Books</a>
+        <a href="/resources.html">Resources</a>
+        <a href="/store.html">Digital Store</a>
+      </nav>
+    </header>
+
+    <h1 id="page-title">The Digital Store</h1>
+    <p class="lead">Access Freedom Mutepfe's transformative works. Secure purchase of books and other digital resources.</p>
+
+    <div class="product-grid" role="list" aria-labelledby="page-title">
+      <!-- Book Product 1 -->
+      <article class="product-item" role="listitem">
+        <img src="/assets/book-cover-1.jpg" alt="Book Title 1 Cover" />
+        <h3>The Unraveling Within</h3>
+        <div class="price">$19.99</div>
+        <p>A gentle guide to understanding inherited patterns and emotional overwhelm. Learn to reclaim your inner narrative.</p>
+        <button class="cta" onclick="initiatePurchase('The Unraveling Within', 19.99)">Purchase Now</button>
+      </article>
+
+      <!-- Book Product 2 -->
+      <article class="product-item" role="listitem">
+        <img src="/assets/book-cover-2.jpg" alt="Book Title 2 Cover" />
+        <h3>Empathic Grounding</h3>
+        <div class="price">$16.50</div>
+        <p>Transform sensitivity from overwhelm into strength. Practical tools for setting boundaries and cultivating emotional safety.</p>
+        <button class="cta" onclick="initiatePurchase('Empathic Grounding', 16.50)">Purchase Now</button>
+      </article>
+
+      <!-- Add more products here -->
+      <!--
+      <article class="product-item" role="listitem">
+        <img src="/assets/workbook-cover.jpg" alt="Workbook Cover" />
+        <h3>Inner Excavation Workbook</h3>
+        <div class="price">$24.99</div>
+        <p>Interactive exercises to deepen your journey of self-discovery and healing.</p>
+        <button class="cta" onclick="initiatePurchase('Inner Excavation Workbook', 24.99)">Purchase Now</button>
+      </article>
+      -->
+    </div>
+
+    <!-- Basic Checkout Overlay -->
+    <div id="checkoutOverlay">
+      <div id="checkoutContent">
+        <span id="closeCheckout" onclick="closeCheckout()">&times;</span>
+        <h2>Checkout</h2>
+        <p>You are about to purchase:</p>
+        <strong id="checkoutProductName"></strong>
+        <div class="price" id="checkoutProductPrice"></div>
+        <p style="margin-top:20px;color:var(--muted)">This is a placeholder checkout. In a real store, this would integrate with a payment gateway (Stripe, PayPal, etc.).</p>
+        <button class="cta" onclick="completePurchase()" style="margin-top:20px;background:#d3e0d5">Complete Purchase (Simulated)</button>
+      </div>
+    </div>
+
+    <footer role="contentinfo" style="margin-top:48px">
+      <div>© <span id="year"></span> Freedom Mutepfe. All rights reserved.</div>
+      <div style="margin-top:6px">A Restorative Sanctuary for inner work.</div>
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function initiatePurchase(productName, price) {
+      document.getElementById('checkoutProductName').textContent = productName;
+      document.getElementById('checkoutProductPrice').textContent = `$${price.toFixed(2)}`;
+      document.getElementById('checkoutOverlay').style.display = 'block';
+    }
+
+    function closeCheckout() {
+      document.getElementById('checkoutOverlay').style.display = 'none';
+    }
+
+    function completePurchase() {
+      alert('Thank you for your simulated purchase! In a real store, this would redirect to a payment processor.');
+      closeCheckout();
+      // In a real application, you would redirect to a payment gateway or show a success message.
+    }
+
+    // Close overlay if clicking outside of content
+    window.onclick = function(event) {
+      if (event.target == document.getElementById('checkoutOverlay')) {
+        closeCheckout();
+      }
+    }
+  </script>
+</body>
+</html>

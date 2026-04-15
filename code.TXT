@@ -1,0 +1,16 @@
+final folder structure
+freedommutepfe-site/
+├─ index.html
+├─ about.html
+├─ books.html
+├─ resources.html
+├─ store.html
+├─ sitemap.xml
+├─ robots.txt
+├─ .gitignore
+├─ README.md
+└─ assets/
+├─ author-avatar.jpg
+├─ book-cover-1.jpg
+├─ book-cover-2.jpg
+└─ favicon.ico

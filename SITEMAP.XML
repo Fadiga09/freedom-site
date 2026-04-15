@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Your website's primary URL -->
+  <url>
+    <loc>https://www.yourdomain.com/</loc>
+    <lastmod>2026-04-15</lastmod> <!-- Update this to the last modification date of your homepage -->
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- About page -->
+  <url>
+    <loc>https://www.yourdomain.com/about.html</loc>
+    <lastmod>2026-04-15</lastmod> <!-- Update this -->
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Books page -->
+  <url>
+    <loc>https://www.yourdomain.com/books.html</loc>
+    <lastmod>2026-04-15</lastmod> <!-- Update this -->
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Resources page -->
+  <url>
+    <loc>https://www.yourdomain.com/resources.html</loc>
+    <lastmod>2026-04-15</lastmod> <!-- Update this -->
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Store page -->
+  <url>
+    <loc>https://www.yourdomain.com/store.html</loc>
+    <lastmod>2026-04-15</lastmod> <!-- Update this -->
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Add URLs for individual books or resources if you have separate pages for them -->
+  <!--
+  <url>
+    <loc>https://www.yourdomain.com/books/the-unraveling-within.html</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  -->
+</urlset>
